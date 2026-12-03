@@ -59,7 +59,7 @@ const translations = {
       {
         title: "Project Five",
         html:
-          "<strong>J C Co., Ltd.</strong><br><i>(Web System Development for a Securities Company)</i><br>January–October 2026<br><br>" +
+          "<strong>GNC Co., Ltd.</strong><br><i>(Web System Development for a Securities Company)</i><br>January–October 2026<br><br>" +
           "• Revised detailed design documents.<br>" +
           "• Implemented program changes.<br>" +
           "• Prepared test specifications.<br>" +
