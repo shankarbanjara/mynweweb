@@ -125,7 +125,7 @@ const translations = {
       {
         title: "プロジェクト5",
         html:
-          "<strong>株式会社GCN</strong><br><i>（証券会社のWebシステム開発）</i><br>2026年1月～10月<br><br>" +
+          "<strong>株式会社GNC</strong><br><i>（証券会社のWebシステム開発）</i><br>2026年1月～10月<br><br>" +
           "・詳細設計書の修正<br>" +
           "・プログラミング<br>" +
           "・テスト仕様書の作成<br>" +
