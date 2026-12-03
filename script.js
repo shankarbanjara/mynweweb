@@ -55,6 +55,16 @@ const translations = {
           "• Investigated issues and cancellation data for credit, e-money, and QR payments using DynamoDB.<br>" +
           "• Provided phone and email support to merchants in Japanese business style.<br>" +
           "• Ensured accurate operations with thorough reporting and confirmations."
+      },
+      {
+        title: "Project Five",
+        html:
+          "<strong>J C Co., Ltd.</strong><br><i>(Web System Development for a Securities Company)</i><br>January–October 2026<br><br>" +
+          "• Revised detailed design documents.<br>" +
+          "• Implemented program changes.<br>" +
+          "• Prepared test specifications.<br>" +
+          "• Executed tests.<br>" +
+          "• Prepared meeting minutes, reports, and other documentation."
       }
     ],
     // Alerts
@@ -115,7 +125,7 @@ const translations = {
       {
         title: "プロジェクト5",
         html:
-          "<strong>株式会社GCN</strong><br><i>（決済端末の障害対応・加盟店サポート）</i><br>2026年1月～10月<br><br>" +
+          "<strong>株式会社GCN</strong><br><i>（証券会社のWebシステム開発）</i><br>2026年1月～10月<br><br>" +
           "・詳細設計書の修正<br>" +
           "・プログラミング<br>" +
           "・テスト仕様書の作成<br>" +
