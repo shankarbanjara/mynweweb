@@ -51,7 +51,7 @@ const translations = {
       {
         title: "Project Four",
         html:
-          "<strong>T S Co., Ltd.</strong><br><i>(Payment Terminal Support & Merchant Assistance)</i><br>September 2023 – Present<br><br>" +
+          "<strong>T S Co., Ltd.</strong><br><i>(Payment Terminal Support & Merchant Assistance)</i><br>September 2023 – December 2025<br><br>" +
           "• Investigated issues and cancellation data for credit, e-money, and QR payments using DynamoDB.<br>" +
           "• Provided phone and email support to merchants in Japanese business style.<br>" +
           "• Ensured accurate operations with thorough reporting and confirmations."
@@ -117,7 +117,7 @@ const translations = {
       {
         title: "プロジェクト4",
         html:
-          "<strong>株式会社T S</strong><br><i>（決済端末の障害対応・加盟店サポート）</i><br>2023年9月～現在<br><br>" +
+          "<strong>株式会社T S</strong><br><i>（決済端末の障害対応・加盟店サポート）</i><br>2023年9月～2025年12月<br><br>" +
           "・電話で決済確認のお問い合わせ対応／クレジット／電子マネー／QR決済の不具合・取消データを DynamoDB で調査<br>" +
           "・電話／メールで加盟店担当へ報告<br>" +
           "・報連相を徹底し、金銭に関わる運用の精度を担保"
