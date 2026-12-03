@@ -28,7 +28,7 @@ const translations = {
       {
         title: "Project One",
         html:
-          "<strong>Hitachi Solutions Ltd.</strong><br><i>(Manufacturing Support & Inspection)</i><br>April 2020 – December 2020  (New Graduate)<br><br>" +
+          "<strong>H S Ltd.</strong><br><i>(Manufacturing Support & Inspection)</i><br>April 2020 – December 2020  (New Graduate)<br><br>" +
           "• Supported assembly and quality inspection of home appliances (≈700 units/day).<br>" +
           "• Created daily defect statistics and presented quality reports in meetings.<br>" +
           "• Learned preparation, finishing, and inspection flows, understanding end-to-end manufacturing."
@@ -36,7 +36,7 @@ const translations = {
       {
         title: "Project Two",
         html:
-          "<strong>NEC System Ltd.</strong><br><i>(Ministry of Health V-SYS System Operations Support)</i><br>March 2021 – April 2023<br><br>" +
+          "<strong>N S Ltd.</strong><br><i>(Ministry of Health V-SYS System Operations Support)</i><br>March 2021 – April 2023<br><br>" +
           "• Managed accounts and lifecycle for the V-SYS vaccine management system.<br>" +
           "• Produced age-based statistics, handled incidents, and monitored WAF security.<br>" +
           "• Worked with Salesforce, Microsoft Teams, and Windows OS."
@@ -44,14 +44,14 @@ const translations = {
       {
         title: "Project Three",
         html:
-          "<strong>Hitachi Systems Ltd.</strong><br><i>(Internal Web Form Development for Merchants – Short-Term)</i><br>May 2023 – August 2023<br><br>" +
+          "<strong>H S Ltd.</strong><br><i>(Internal Web Form Development for Merchants – Short-Term)</i><br>May 2023 – August 2023<br><br>" +
           "• Built internal forms and application pages using AWS Cloud9 and Spring Boot.<br>" +
           "• Contributed to both backend and frontend with Java, HTML, and CSS."
       },
       {
         title: "Project Four",
         html:
-          "<strong>Teraoka Seiko Co., Ltd.</strong><br><i>(Payment Terminal Support & Merchant Assistance)</i><br>September 2023 – Present<br><br>" +
+          "<strong>T S Co., Ltd.</strong><br><i>(Payment Terminal Support & Merchant Assistance)</i><br>September 2023 – Present<br><br>" +
           "• Investigated issues and cancellation data for credit, e-money, and QR payments using DynamoDB.<br>" +
           "• Provided phone and email support to merchants in Japanese business style.<br>" +
           "• Ensured accurate operations with thorough reporting and confirmations."
@@ -84,7 +84,7 @@ const translations = {
       {
         title: "プロジェクト1",
         html:
-          "<strong>株式会社日立ソリューションズ</strong><br><i>（製造支援・検査業務）</i><br>2020年4月～2020年12月（新卒）<br><br>" +
+          "<strong>H S</strong><br><i>（製造支援・検査業務）</i><br>2020年4月～2020年12月（新卒）<br><br>" +
           "・家電製品の構築支援・品質検査（約700台/日）<br>" +
           "・不備台数の統計を日次で作成し、会議で品質報告<br>" +
           "・段取り・仕上げ・検査の工程を理解し、現場の流れを把握"
@@ -92,7 +92,7 @@ const translations = {
       {
         title: "プロジェクト2",
         html:
-          "<strong>NECシステム株式会社</strong><br><i>（厚生労働省 V-SYSシステム運用サポート）</i><br>2021年3月～2023年4月<br><br>" +
+          "<strong>N S</strong><br><i>（厚生労働省 V-SYSシステム運用サポート）</i><br>2021年3月～2023年4月<br><br>" +
           "・V-SYS（ワクチン接種管理）のアカウント管理・ライフサイクル管理<br>" +
           "・年齢別統計の作成、障害対応、WAF監視<br>" +
           "・Salesforce／Teams／Windows OS を使用"
@@ -100,14 +100,14 @@ const translations = {
       {
         title: "プロジェクト3",
         html:
-          "<strong>株式会社日立システム</strong><br><i>（加盟店向け社内Webフォーム開発・短期）</i><br>2023年5月～8月<br><br>" +
+          "<strong>H S</strong><br><i>（加盟店向け社内Webフォーム開発・短期）</i><br>2023年5月～8月<br><br>" +
           "・AWS Cloud9 と Spring Boot でフォーム／申請ページを開発<br>" +
           "・Java／HTML／CSS によるフロント・バック双方を担当"
       },
       {
         title: "プロジェクト4",
         html:
-          "<strong>株式会社寺岡精工</strong><br><i>（決済端末の障害対応・加盟店サポート）</i><br>2023年9月～現在<br><br>" +
+          "<strong>T S</strong><br><i>（決済端末の障害対応・加盟店サポート）</i><br>2023年9月～現在<br><br>" +
           "・電話で決済確認のお問い合わせ対応／クレジット／電子マネー／QR決済の不具合・取消データを DynamoDB で調査<br>" +
           "・電話／メールで加盟店担当へ報告<br>" +
           "・報連相を徹底し、金銭に関わる運用の精度を担保"
